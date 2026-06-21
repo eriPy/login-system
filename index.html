@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>primera prueba</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="sesion">
+            <!--hacemos los 2 botones para el inicio de sesion-->
+            <h2 class="saludo">Bienvenido</h2>
+            <div class="botones"><!--esto para que al ocultar el menu de sesion no de problemas con el flex-->
+                <button type="submit" class="existe">Iniciar sesion</button>
+                <button type="submit" class="no-existe">Crear cuenta</button>
+            </div>
+        </div>
+        <form class="form-existe">
+            <h2 class="texto-sesion">Iniciar Sesion</h2>
+            <div class="cuerpo-logear">
+                <label for="usuario-existe">Ingrese su Usuario</label>
+                <input type="text" id="usuario-existe" placeholder="Ingrese su usuario">
+                <div class="mensaje-usuario-login">
+                    <p>Usuario no encontrado</p>
+                </div>
+                <label for="contr-existe">Ingrese su Contraseña</label>
+                <input type="password" id="contr-existe" placeholder="Ingrese la contraseña actual">
+                <div class="mensaje-contraseña-login">
+                    <p>Contraseña incorrecta</p>
+                </div>
+                <button type="submit" class="login-existe">Iniciar Sesion</button>
+                <button type="submit" class="no-tiene">¿No tienes cuenta?</button>
+            </div>
+        </form>
+        <form class="form-nuevo">
+            <h2 class="texto-sesion">Crear Cuenta</h2>
+            <div class="cuerpo-crear">
+                <label for="usuario-nuevo">Ingrese su Usuario</label>
+                <input type="text" id="usuario-nuevo" placeholder="Ingrese su usuario">
+                <div class="mensaje-usuario">
+                    <p>Este usuario ya existe</p>
+                </div>
+                <label for="contr-nuevo">Ingrese su Contraseña</label>
+                <input type="password" id="contr-nuevo" placeholder="Ingrese su contraseña">
+                <label for="confir-contr">Confirmar Contraseña</label>
+                <input type="password" id="confir-contr" placeholder="Confirmar contraseña">
+                <p class="adv-coincid">Las contraseñas deben coincidir</p>
+                <p class="adv-caract">La contraseña debe tener minimo 8 caracteres</p>
+                <button type="submit" class="registro">Registrarse</button>
+                <button type="submit" class="si-tiene">¿Ya tienes cuenta?</button>
+            </div>
+        </form>
+        <form class="entro">
+            <!--mostrara un mensaje de bienvenida segun el usuario-->
+            <div class="manipular"></div>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

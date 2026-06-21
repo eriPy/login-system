@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+}
+:root {/*unos cuantos datos en variables listas*/
+  --color-fondo: #0f0f1a;
+  --color-primario: #7c3aed;
+  --color-texto: #e2e8f0;
+  --color-texto-suave: #94a3b8;
+  --borde-radio: 12px;
+  --font-family: 'Inter', sans-serif;
+  --font-family-two: 'Fira Code', monospace;
+}
+.oculto {
+  display: none;
+}
+.bienvenida {
+  font-size: 50px;
+  color: white;
+  font-family: var(--font-family-two);
+  font-weight: bold;
+}
+.mensaje-de-entrada {
+  font-family: var(--font-family);
+  font-size: 30px;
+  color: white;
+  font-weight: bold;
+}
+.no-cumple {
+  border-color: #db1919;
+  text-transform: uppercase;
+}
+.mensaje-usuario-login, .mensaje-contraseña-login, .mensaje-usuario, .adv-coincid, .adv-caract {
+  font-family: var(--font-family-two);
+  font-size: 12px;
+}
+.cuerpo-crear, .cuerpo-logear, .manipular {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  margin-top: 20px;
+}
+.botones   {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  margin-top: 70px;
+}
+input {
+  width: 225px;
+  height: 30px;
+  font-family: var(--font-family-two);
+  font-size: 10px;
+
+}
+label {
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+  font-family: var(--font-family);
+  text-align: center;
+}
+.si-tiene, .no-tiene {/*los botones sin fondo*/
+  background: transparent;
+  text-decoration: underline;
+  width: 190px;
+  height: 20px;
+  font-size: 15px;
+  font-family: var(--font-family-two);
+  border: none;
+}
+.si-tiene:hover, .no-tiene:hover {/*hacemos su hover*/
+  cursor: pointer;
+  color: rgb(104, 160, 223)
+}
+/*esta parte es la de los botones que saldran*/
+.no-existe, .existe {/*los botones del primer div*/
+  background-color: #507ebe;
+  font-family: var(--font-family);
+  font-size: 20px;
+  font-weight: bold;
+  color: black;
+  width: 200px;
+  height: 35px;
+  border: none;
+}
+.login-existe, .registro, .boton-cerrar {/*los botones del login*/
+  background-color: #507ebe;
+  font-family: var(--font-family);
+  font-size: 20px;
+  font-weight: bold;
+  color: black;
+  width: 150px;
+  height: 35px;
+  border: none;
+  text-align: center;
+}
+.no-existe:hover, .existe:hover, .login-existe:hover, .registro:hover, .boton-cerrar:hover {/*el hover de todos los botones que si tengan fondo*/
+  transform: translateY(-4px);
+  background-color: #41689e ;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+.saludo, .texto-sesion {/*el saludo de bienvenido*/
+  background-color: #1f0c3f;
+  font-family: var(--font-family-two);
+  color: white;
+  font-size: 40px;
+  width: 100%;
+  display: flex;
+  height: 20%;
+  font-weight: bold;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+.sesion, .form-existe, .form-nuevo {/*el fondo de los div y form*/
+  width: 400px;
+  height: 100vh;/*para que cubra todo en vertical*/
+  background-color: white;
+  margin: 0;
+  position: absolute;/*posicion absolute con left y top al 0 para que se quede pegado a la izquierda de la pantalla*/
+  left: 0;
+  top: 0;
+}
+body {/*el fondo*/
+  background-color: #2a1157;
+  margin: 0;
+}
+main {/*alineamos los elementos en el main*/
+  display: flex;
+  flex-direction: column;/*acomoda los elementos en vertical, uno encima del otro*/
+  align-items: center;
+  justify-content: center;
+  gap: 30px;/*da un espacio entre elementos*/        
+  width: 100%;
+}
